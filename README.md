@@ -10,6 +10,8 @@
 [![HuggingFace Model](https://img.shields.io/badge/🤗%20Model-Wholebody-blue)](https://huggingface.co/teemosliang/SDPose-Wholebody)
 [![HuggingFace Space](https://img.shields.io/badge/🤗%20Space-Demo-yellow)](https://huggingface.co/spaces/teemosliang/SDPose)
 [![ComfyUI Node](https://img.shields.io/badge/ComfyUI-SDPose--OOD-blue)](https://github.com/judian17/ComfyUI-SDPose-OOD)
+[![Total Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmodelpulse.ifsp.dev%2Fapi%2Fmodel%2FComfy-Org%2FSDPose&query=%24.model.fam_all&label=Total%20Downloads&color=b58a36)](https://modelpulse.ifsp.dev/model/Comfy-Org/SDPose)
+[![HF Downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FComfy-Org%2FSDPose&query=%24.downloads&suffix=%2Fmonth&label=HF%20Downloads&color=00695c&logo=huggingface)](https://huggingface.co/Comfy-Org/SDPose)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 [Shuang Liang](https://t-s-liang.github.io)<sup>1,5†</sup>,
